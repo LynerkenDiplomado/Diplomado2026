@@ -1,0 +1,69 @@
+p {
+    color: #B200B9;/* Texto morado */
+} /* Selector de etiqueta */
+
+.fondo {
+    background-color: #B200B9; /* Texto Morado */
+} /* Selector de clase */
+
+#centrar-texto {
+    text-align: center;
+} /* Selector identificador */
+
+* {
+    font-style: italic;
+} /* Selector Universar */
+
+p span { /* Hijos no directos */
+    background-color: #000000; /* Fondo negro */
+    color: #ffffff; /* Texto Blanco */
+} /* Selector descendientes */
+
+h3, small {
+    color: #07DACE; /* Texto azul */
+    background-color: #979797; /* Fondo gris */
+} /* Combinacion de selectores */
+
+div>span {
+    color: #000000; /* Texto negro */
+    background-color: #B200B9; /* Fondo Morado */
+} /* Selector Hijos */
+
+a:active {
+    background-color: #0C00FF; /* Color azul */
+} /* Efecto al pulsar sobre la etiqueta a */
+
+a:link {
+    color: #FF0000; /* Color rojo */
+} /* Cambia el color del enlace cuando se ha ingresado en al mismo */
+
+a:visited {
+    color: #505050; /* Color gris */
+} /* Cambia el color del enlace luego de que ya ha sido visitado */
+
+a:hover{
+    color: #00FF06; /* Color verde */
+} /* Efecto al pasar el cursor del mouse sobre la etiqueta a */
+
+#p1::before {
+    content: 'A - CONTENIDO ANTES DEL PARRAFO - ';
+    color: #FF0000; /* Color rojo */
+} /* Cambios antes del selector */
+
+#p1::after {
+    content: ' - CONTENIDO DESPUES DEL PARRAFO';
+    color: #00FF06; /* Color verde */
+} /* Cambios despues del selector */
+
+#p1::first-letter {
+    color: #000000; /* Color negro */
+} /* Cambios en la primera letra del contenido del selector */
+
+#p1::first-line {
+    color: #0C00FF; /* Color azul */
+} /* Cambios en la primera linea del contenido del selector */
+
+#p1::selection {
+    color: #ffffff; /* Color blanco */
+    background-color: #B200B9; /* Fondo morado */
+} /* Cambios en la seleccion hecha en el selector */

@@ -1,0 +1,39 @@
+.cabecera{
+    /* bgc#green+ta:c */
+    background-color: rgb(59, 255, 20);
+    text-align: center;
+    height: 100px;
+    padding-top: 40px;
+    font-family: Arial;
+}
+
+.imagen{
+    background-color: rgb(227, 3, 133);
+    text-align: center;
+    height: 650px;
+    font-family: Arial;
+    padding-top: 300px;
+}
+
+.noticias{
+    background-color: #020cc0;
+}
+
+.testimonio{
+    background-color: #7f7373;
+    height: 400px;
+    padding: 0%;
+}
+
+.color{
+    background-color: rgb(90, 72, 72);
+}
+
+.empresa{
+    background-color: #0142b2;
+}
+
+.aliado{
+    background-color: #baf006;
+    text-align: center;
+}

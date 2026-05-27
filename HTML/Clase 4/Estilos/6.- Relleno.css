@@ -1,0 +1,26 @@
+.celeste {
+    /* bgc#66faff */
+    background-color: #66faff;
+}
+
+.gris {
+    /* bgc#808080 */
+    background-color: #808080;
+}
+
+.morado {
+    /* bgc#C000FF */
+    background-color: #c000ff;
+}
+
+/* El padding (o relleno) es es espacio que existe dentro de un elemento, situado entre su contenido (como un texto o una imagen) y su borde */
+
+.relleno {
+    /* p10 */
+    padding: 10px;
+    /*  padding-top: Espacio interno arriba
+        padding-bottom: Espacio interno abajo
+        padding-left: Espacio interno izquierda
+        padding-right: Espacio interno derecho
+    */
+}

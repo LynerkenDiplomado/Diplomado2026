@@ -1,0 +1,44 @@
+.celeste{
+    /* bgc#66faff+w150+h150 */
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+}
+
+.gris{
+    /* bgc#808080+w150+h150 */
+    background-color: #808080;
+    width: 150px;
+    height: 150px;
+}
+
+.morado{
+    /* bgc#c000ff+w150+h150 */
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+}
+
+.no-visualizar{
+    /* d:n */
+    display: none;
+    /* Los elementos se ocultan y no se muestran el espacio reservado */
+}
+
+.visualizar-en-linea{
+    /* d:i  */
+    display: inline;
+    /* Los elementos se muestran en la misma linea (respetando el flujo) y no se aceptan las propiedades width, heigth ni margenes verticales */
+}
+
+.visualizar-en-bloque{
+    /* d:b */
+    display: block;
+    /* Los elementos se muestran en lineas independientes y aceptan las propiedades width, height y margenes verticales */
+}
+
+.visualizar-en-linea-bloque{
+    /* d:ib */
+    display: inline-block;
+    /* Los elementos se muestran en la misma linea (respetando el flujo) y se aceptan las propiedades width, height y margenes verticales */
+}

@@ -1,0 +1,38 @@
+.fondo-imagen {
+    background-image: url("../Imagenes/img1.jpeg") ;
+    height: 768px; /* Indicamos la altura */
+    width: 100%; /* Indicamos anchura */
+    background-position: center;
+    /* Asignamos la posicion horizontal dell fondo */
+    background-repeat: repeat;
+    /* Permitimos o No permitimos que se repita la imagen de fondo*/
+    background-size: contain;
+    /* Cover: Redimencionamos la imagen de fondo para que cubra el contendeor por completo
+    Contain: Permitimos que la imagen se muestre por completo en el contenedor */
+    opacity: 1;
+}
+
+#p2 {
+    color: #abff0f;
+    /* Colores por defecto en CSS:display: green = verde white = blanco red = rojo
+    yellow = amarillo black = negro grey = gris blue = azul; */
+}
+
+p {
+    text-indent: 30%; /* Desplazamiento de la primera linea del texto */
+    text-align: justify; /* Alineacion horizontal del texto - valores: rigth | left | center | justify */
+    text-decoration: none; /* Efectos de subrayado, tachado - valores: none | underline | underline wavy | overline | line-through */
+    letter-spacing: 0px; /* Espacio entre caracteres */
+    word-spacing: 20px; /* Espacio entre palabras */
+    text-transform: capitalize; /* Transformacion de texto - valores: capitalize | uppercase | lowercase | none */
+    line-height: 100px; /* Tamaño del espacio entre lineas */
+    vertical-align: middle; /* Alineacion vertical - valores: top | middle | bottom */
+}
+
+.fuente-arial {
+    font-family: Arial, Helvetica, sans-serif; /* Familia de fuentes */
+    font-style: oblique; /* Estilo de fuente - valores: normal | italic | oblique */
+    font-variant: small-caps; /* Convierte el texto en mayusculas, ocupando el espacio del texto en minusculas */
+    font-weight: normal; /* Anchura de los caracteres - valores: normal | bold | bolder | lighter | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 */
+    font-size: large; /* Tamaño de la fuente - valores: xx-small | x-small | small | medium | large | x-large | xx-large | large | smaller | longitud | porcentaje */
+}
