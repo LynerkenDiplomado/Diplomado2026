@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../Estilos/CSS/flexbox.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- .container>.row.my-5>.col>h4{Fill}+p{La clase}>b.badge.bg-dark{.flex-fill}{se puede aplicar a cada uno de los elementoshijo de un contenedor }>b.badge.bg-secondary{.d-flex}{lo que hara es colocar el espacio sobrante de la fila dentro de ese elementos en el cual sea aplicado el}>b.badge.bg-secondary{.felx-fill, }>{tomando en cuenta que , si se aplica la misma clase a varios elementos hijos, entonces se distribuira el espacio sobrenate de la fila en cada unos e los elemtnos}^^^^^br+.fondo-oscuro-altura.d.flex.align-items-start>.fondo-oscuro{Columna Flexible1}*2 -->
+    <div class="container">
+        <div class="row my-5">
+            <div class="col">
+                <h4>Fill</h4>
+                <p>La clase<b class="badge bg-dark">.flex-fill</b>se puede aplicar a cada uno de los elementoshijo de un contenedor <b class="badge bg-secondary">.d-flex</b>lo que hara es colocar el espacio sobrante de la fila dentro de ese elementos en el cual sea aplicado el<b class="badge bg-secondary">.felx-fill, tomando en cuenta que , si se aplica la misma clase a varios elementos hijos, entonces se distribuira el espacio sobrenate de la fila en cada unos e los elemtnos</b></p>
+                <br>
+                <div class="fondo-oscuro-altura d-flex align-items-start">
+                    <div class="fondo-oscuro">Columna Flexible1</div>
+                    <div class="flex-fill fondo-oscuro">Columna Flexible2 (Flex-Fill)</div>
+                    <div class="flex-fill fondo-oscuro">Columna Flexible3 (Flex-Fill)</div>
+                </div>
+            </div>
+        </div>
+        <!-- .row.my-5>.col>h4{Alineacion Grupal}+hr+(p>b{.align-items-start}^.fondo-claro-altura.d-flex.align-items-start>(.fondo-oscuro>{Columna Flexible$})*3^^br+br)*4 -->
+        <div class="row my-5">
+            <div class="col">
+                <h4>Alineacion Grupal</h4>
+                <hr>
+                <p><b>.align-items-start</b></p>
+                <div class="fondo-claro-altura d-flex align-items-start">
+                    <div class="fondo-oscuro">Columna Flexible1</div>
+                    <div class="fondo-oscuro">Columna Flexible2</div>
+                    <div class="fondo-oscuro">Columna Flexible3</div>
+                </div>
+                <br><br>
+                <p><b>.align-items-center</b></p>
+                <div class="fondo-claro-altura d-flex align-items-center">
+                    <div class="fondo-oscuro">Columna Flexible1</div>
+                    <div class="fondo-oscuro">Columna Flexible2</div>
+                    <div class="fondo-oscuro">Columna Flexible3</div>
+                </div>
+                <br><br>
+                <p><b>.align-items-end</b></p>
+                <div class="fondo-claro-altura d-flex align-items-end">
+                    <div class="fondo-oscuro">Columna Flexible1</div>
+                    <div class="fondo-oscuro">Columna Flexible2</div>
+                    <div class="fondo-oscuro">Columna Flexible3</div>
+                </div>
+                <br><br>
+                <p><b>.align-items-stretch</b></p>
+                <div class="fondo-claro-altura d-flex align-items-strech">
+                    <div class="fondo-oscuro">Columna Flexible1</div>
+                    <div class="fondo-oscuro">Columna Flexible2</div>
+                    <div class="fondo-oscuro">Columna Flexible3</div>
+                </div>
+                <br><br>
+            </div>
+        </div>
+        <div class="row my-5">
+            <col>
+                <h4>Alineacion Individual</h4>
+                <hr>
+                <div class="fondo-claro-altura d-flex">
+                    <div class="align-self-start fondo-oscuro">.align-self-start</div>
+                    <div class="align-self-center fondo-oscuro">.align-self-center</div>
+                    <div class="align-self-end fondo-oscuro">.align-self-end</div>
+                    <div class="align-self-strech fondo-oscuro">.align-self-strech</div>
+                </div>
+            </col>
+        </div>
+        <!-- .row.my-5>.col>h4{Margenes Automaticos}+hr+(.fondo-claro-altura.d-flex.justify-content-end>div.me-auto.fondo-oscuro{me.-auto}+(.fondo-oscuro{Columna Flexible $})*2)*4 -->
+        <div class="row my-5">
+            <div class="col">
+                <h4>Margenes Automaticos</h4>
+                <hr>
+                <div class="fondo-claro-altura d-flex justify-content-end">
+                    <div class="me-auto fondo-oscuro">me.-auto</div>
+                    <div class="fondo-oscuro">Columna Flexible 2</div>
+                    <div class="fondo-oscuro">Columna Flexible 3</div>
+                </div>
+                <div class="fondo-claro-altura d-flex justify-content-start">
+                    <div class="fondo-oscuro">Columna Flexible 1</div>
+                    <div class="fondo-oscuro">Columna Flexible 2</div>
+                    <div class="ms-auto fondo-oscuro">ms.-auto</div>
+                </div>
+                <div class="fondo-claro-altura d-flex flex-column align-items-start" style="height: 250px">
+                    <div class="mb-auto fondo-oscuro">mb.-auto</div>
+                    <div class="fondo-oscuro">Columna Flexible 2</div>
+                    <div class="fondo-oscuro">Columna Flexible 3</div>
+                </div>
+                <div class="fondo-claro-altura d-flex flex-column align-items-end" style="height: 250px">
+                    <div class="fondo-oscuro">Columna Flexible 1</div>
+                    <div class="fondo-oscuro">Columna Flexible 2</div>
+                    <div class="mt-auto fondo-oscuro">mt.-auto</div>
+                </div>
+            </div>
+        </div>
+        </div>
+    <script src="../js/bootstrap.min.js"></script>
+</body>
+</html>
